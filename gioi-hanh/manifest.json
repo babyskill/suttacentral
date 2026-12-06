@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "versionCode": 1,
+  "generatedAt": "2026-12-06T23:55:00+07:00",
+  "files": {
+    "precepts": {
+      "path": "precepts.json",
+      "sha256": "fcddc50fdbbea0da65b13311f032c2aba687a0caad8b93ed355d68abe779b029"
+    },
+    "dhutanga": {
+      "path": "dhutanga.json",
+      "sha256": ""
+    }
+  }
+}

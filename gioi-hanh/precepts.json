@@ -1,0 +1,367 @@
+{
+  "versionCode": 1,
+  "groups": [
+    {
+      "id": "ngu-gioi",
+      "order": 1,
+      "title": "Ngũ giới (Pañcasīla)",
+      "titleEn": "Five Precepts (Pañcasīla)",
+      "description": "Năm giới căn bản của người cư sĩ tại gia, nền tảng của đời sống bình an và thiện lành.",
+      "descriptionEn": "The five foundational training rules for lay Buddhists, supporting a peaceful and ethical life.",
+      "precepts": [
+        {
+          "id": "ngu-gioi-1",
+          "groupId": "ngu-gioi",
+          "title": "1. Không sát sinh",
+          "titleEn": "1. Abstaining from killing",
+          "paliText": "Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa sự sát sinh.",
+          "meaning": "Tránh cố ý giết hại hoặc làm tổn thương thân mạng của con người và mọi loài chúng sinh.",
+          "meaningEn": "Refraining from intentionally taking the life of humans or any living beings.",
+          "whyToKeep": "Nuôi dưỡng tâm từ bi, tôn trọng sự sống của muôn loài và giảm bớt oan trái, sợ hãi trong đời sống.",
+          "whyToKeepEn": "Cultivates compassion, respects the life of all beings, and reduces enmity and fear.",
+          "chantLines": [
+            {
+              "pali": "Pāṇātipātā veramaṇī",
+              "viet": "Con xin tránh xa sự sát sinh,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Hôm nay không giết hại côn trùng hay sinh vật nào; nhẹ nhàng phóng thích nếu gặp chúng trong nhà.",
+            "textEn": "Avoid harming any insect or living creature today; gently release any found indoors."
+          }
+        },
+        {
+          "id": "ngu-gioi-2",
+          "groupId": "ngu-gioi",
+          "title": "2. Không trộm cắp",
+          "titleEn": "2. Abstaining from stealing",
+          "paliText": "Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa sự lấy của không cho.",
+          "meaning": "Không lấy vật không phải của mình bằng trộm cắp, lừa dối, chiếm đoạt hay gian lận.",
+          "meaningEn": "Refraining from taking what is not given through theft, fraud, or dishonesty.",
+          "whyToKeep": "Bảo vệ sự tin cậy giữa người với người, nuôi dưỡng lòng tri túc và sự ngay thẳng.",
+          "whyToKeepEn": "Protects mutual trust and cultivates contentment and integrity.",
+          "chantLines": [
+            {
+              "pali": "Adinnādānā veramaṇī",
+              "viet": "Con xin tránh xa sự lấy của không cho,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Kiểm tra lại một việc nhỏ trong công việc hoặc mua bán hôm nay để bảo đảm hoàn toàn minh bạch, không lấy phần không thuộc về mình.",
+            "textEn": "Check one small transaction or task today to ensure complete honesty and take only what is rightfully yours."
+          }
+        },
+        {
+          "id": "ngu-gioi-3",
+          "groupId": "ngu-gioi",
+          "title": "3. Không tà hạnh trong dục vọng",
+          "titleEn": "3. Abstaining from sexual misconduct",
+          "paliText": "Kāmesu micchācārā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa sự tà hạnh trong các dục.",
+          "meaning": "Giữ gìn thủy chung, tôn trọng ranh giới và phẩm giá của bản thân cũng như người khác trong đời sống tình cảm.",
+          "meaningEn": "Refraining from sexual misconduct, upholding faithfulness, consent, and respect for others' boundaries.",
+          "whyToKeep": "Bảo vệ hạnh phúc gia đình, giữ tâm trong sáng và tránh gây tổn thương sâu sắc cho người khác.",
+          "whyToKeepEn": "Protects family harmony, keeps the mind clear, and prevents deep harm to others.",
+          "chantLines": [
+            {
+              "pali": "Kāmesu micchācārā veramaṇī",
+              "viet": "Con xin tránh xa sự tà hạnh trong các dục,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Giữ ánh mắt và lời nói tôn trọng, chung thủy; tránh xem hoặc chia sẻ nội dung kích thích dục vọng thiếu lành mạnh.",
+            "textEn": "Keep your gaze and speech respectful and faithful; avoid consuming or sharing unwholesome sensual content."
+          }
+        },
+        {
+          "id": "ngu-gioi-4",
+          "groupId": "ngu-gioi",
+          "title": "4. Không nói dối",
+          "titleEn": "4. Abstaining from false speech",
+          "paliText": "Musāvādā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa sự nói dối.",
+          "meaning": "Không cố ý nói sai sự thật để lừa gạt hay hại người; hướng tới lời nói chân thật, hòa nhã và có ích.",
+          "meaningEn": "Refraining from intentional lying, and inclining toward truthful, gentle, and helpful speech.",
+          "whyToKeep": "Lời nói chân thật là gốc của sự tin cậy và giúp tâm không phải che giấu, bất an.",
+          "whyToKeepEn": "Truthful speech is the root of trust and frees the mind from concealment and anxiety.",
+          "chantLines": [
+            {
+              "pali": "Musāvādā veramaṇī",
+              "viet": "Con xin tránh xa sự nói dối,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Hôm nay không nói dối dù chỉ một câu đùa hay lời xã giao; nếu chưa biết rõ thì nói thật là mình chưa biết.",
+            "textEn": "Avoid any falsehood today, even in jokes or polite excuses; if unsure, simply say you do not know."
+          }
+        },
+        {
+          "id": "ngu-gioi-5",
+          "groupId": "ngu-gioi",
+          "title": "5. Không uống rượu và chất gây say nghiện",
+          "titleEn": "5. Abstaining from intoxicants",
+          "paliText": "Surā-meraya-majja-pamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa rượu và các chất gây say dễ duôi.",
+          "meaning": "Tránh sử dụng rượu bia và các chất gây nghiện làm mờ trí tuệ và mất chánh niệm.",
+          "meaningEn": "Refraining from alcohol and intoxicants that cloud mindfulness and lead to heedlessness.",
+          "whyToKeep": "Giữ trí óc tỉnh táo để giữ vững bốn giới đầu và sống trọn vẹn trong chánh niệm.",
+          "whyToKeepEn": "Keeps the mind clear and sober so the other four precepts and mindfulness can be protected.",
+          "chantLines": [
+            {
+              "pali": "Surā-meraya-majja-pamādaṭṭhānā veramaṇī",
+              "viet": "Con xin tránh xa rượu và các chất gây say dễ duôi,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Hôm nay giữ thân tâm hoàn toàn tỉnh táo, không dùng đồ uống có cồn hay chất kích thích gây mê mờ.",
+            "textEn": "Stay completely sober today without alcohol or mind-clouding substances."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bat-gioi",
+      "order": 2,
+      "title": "Bát quan trai giới (Aṭṭhaṅga-sīla)",
+      "titleEn": "Eight Uposatha Precepts (Aṭṭhaṅga-sīla)",
+      "description": "Tám giới thanh tịnh dành cho ngày trai giới (Uposatha), giúp cư sĩ tập sống giản dị như bậc xuất gia.",
+      "descriptionEn": "Eight precepts observed on Uposatha days to cultivate simplicity and stillness akin to monastic life.",
+      "precepts": [
+        {
+          "id": "bat-gioi-1",
+          "groupId": "bat-gioi",
+          "title": "1. Không sát sinh",
+          "titleEn": "1. Abstaining from killing",
+          "paliText": "Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa sự sát sinh.",
+          "meaning": "Không cố ý giết hại hoặc làm tổn thương bất kỳ sinh mạng nào.",
+          "meaningEn": "Refraining from intentionally taking the life of any living being.",
+          "whyToKeep": "Nuôi dưỡng tâm từ ái trong ngày trai tịnh.",
+          "whyToKeepEn": "Cultivates loving-kindness throughout the observance day.",
+          "chantLines": [
+            {
+              "pali": "Pāṇātipātā veramaṇī",
+              "viet": "Con xin tránh xa sự sát sinh,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Giữ tâm hiền hòa, tránh làm hại mọi sinh linh trong suốt ngày hôm nay.",
+            "textEn": "Maintain gentleness and avoid harming any living being throughout today."
+          }
+        },
+        {
+          "id": "bat-gioi-2",
+          "groupId": "bat-gioi",
+          "title": "2. Không trộm cắp",
+          "titleEn": "2. Abstaining from stealing",
+          "paliText": "Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa sự lấy của không cho.",
+          "meaning": "Không lấy bất cứ vật gì chưa được phép cho.",
+          "meaningEn": "Refraining from taking anything that has not been given.",
+          "whyToKeep": "Giữ sự thanh bạch và lòng tri túc.",
+          "whyToKeepEn": "Upholds purity of conduct and contentment.",
+          "chantLines": [
+            {
+              "pali": "Adinnādānā veramaṇī",
+              "viet": "Con xin tránh xa sự lấy của không cho,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Trân trọng những gì mình đang có, không tham cầu phần của người khác.",
+            "textEn": "Appreciate what you have today and refrain from coveting what belongs to others."
+          }
+        },
+        {
+          "id": "bat-gioi-3",
+          "groupId": "bat-gioi",
+          "title": "3. Không hành dâm (giữ phạm hạnh)",
+          "titleEn": "3. Abstaining from all sexual activity",
+          "paliText": "Abrahmacariyā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa sự hành phi phạm hạnh.",
+          "meaning": "Trong ngày trai giới, kiêng hoàn toàn mọi hành vi tình dục để giữ thân tâm thanh tịnh.",
+          "meaningEn": "Observing complete celibacy for the day to keep body and mind serene.",
+          "whyToKeep": "Tạm buông bỏ dục lạc thế gian trong một ngày đêm để tâm dễ lắng dịu vào thiền định.",
+          "whyToKeepEn": "Temporarily steps back from sensual indulgence so the mind settles more easily in stillness.",
+          "chantLines": [
+            {
+              "pali": "Abrahmacariyā veramaṇī",
+              "viet": "Con xin tránh xa sự hành phi phạm hạnh,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Dành thời gian một mình yên tĩnh trong ngày để đọc kinh hoặc hành thiền.",
+            "textEn": "Spend quiet time alone today reading suttas or practicing meditation."
+          }
+        },
+        {
+          "id": "bat-gioi-4",
+          "groupId": "bat-gioi",
+          "title": "4. Không nói dối",
+          "titleEn": "4. Abstaining from false speech",
+          "paliText": "Musāvādā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa sự nói dối.",
+          "meaning": "Giữ lời nói chân thật, tránh nói dối, nói chia rẽ, nói thô ác hay nói vô ích.",
+          "meaningEn": "Upholding truthful speech and avoiding false, divisive, harsh, or idle talk.",
+          "whyToKeep": "Giữ khẩu nghiệp thanh tịnh giúp tâm an ổn suốt ngày trai.",
+          "whyToKeepEn": "Purifying speech keeps the mind calm and steady throughout the observance day.",
+          "chantLines": [
+            {
+              "pali": "Musāvādā veramaṇī",
+              "viet": "Con xin tránh xa sự nói dối,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Hôm nay nói ít lại, chỉ nói điều chân thật và cần thiết.",
+            "textEn": "Speak less today, uttering only what is truthful and necessary."
+          }
+        },
+        {
+          "id": "bat-gioi-5",
+          "groupId": "bat-gioi",
+          "title": "5. Không uống rượu và chất gây say",
+          "titleEn": "5. Abstaining from intoxicants",
+          "paliText": "Surā-meraya-majja-pamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa rượu và các chất gây say dễ duôi.",
+          "meaning": "Tránh hoàn toàn rượu bia và mọi chất gây nghiện làm mất tỉnh thức.",
+          "meaningEn": "Refraining completely from alcohol and mind-clouding intoxicants.",
+          "whyToKeep": "Bảo vệ sự tỉnh giác trong ngày hành trì Bát Quan Trai.",
+          "whyToKeepEn": "Protects alertness and clarity throughout the Uposatha practice.",
+          "chantLines": [
+            {
+              "pali": "Surā-meraya-majja-pamādaṭṭhānā veramaṇī",
+              "viet": "Con xin tránh xa rượu và các chất gây say dễ duôi,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Uống nước lọc hoặc trà thanh nhẹ, giữ đầu óc tỉnh táo trọn ngày.",
+            "textEn": "Drink plain water or light tea and keep the mind clear all day."
+          }
+        },
+        {
+          "id": "bat-gioi-6",
+          "groupId": "bat-gioi",
+          "title": "6. Không ăn phi thời (sau giờ ngọ)",
+          "titleEn": "6. Abstaining from eating at improper times",
+          "paliText": "Vikālabhojanā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa sự ăn phi thời.",
+          "meaning": "Chỉ ăn từ sáng đến trước chính ngọ (12 giờ trưa), buổi chiều tối nhịn ăn (chỉ uống nước lọc nếu cần).",
+          "meaningEn": "Eating only between dawn and solar noon, refraining from solid food in the afternoon and evening.",
+          "whyToKeep": "Giúp thân nhẹ nhàng, ít buồn ngủ vào buổi tối, thuận lợi cho việc tọa thiền và học Pháp.",
+          "whyToKeepEn": "Keeps the body light and less drowsy in the evening, supporting meditation and Dhamma study.",
+          "chantLines": [
+            {
+              "pali": "Vikālabhojanā veramaṇī",
+              "viet": "Con xin tránh xa sự ăn phi thời,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Thử dùng bữa trưa xong trước 12 giờ và buổi chiều tối chỉ uống nước lọc (nếu sức khỏe cho phép).",
+            "textEn": "Try finishing lunch before noon and having only water in the evening if your health permits."
+          }
+        },
+        {
+          "id": "bat-gioi-7",
+          "groupId": "bat-gioi",
+          "title": "7. Không múa hát, xem nghe giải trí và trang điểm",
+          "titleEn": "7. Abstaining from entertainment and adornment",
+          "paliText": "Nacca-gīta-vādita-visūkadassana-mālā-gandha-vilepana-dhāraṇa-maṇḍana-vibhūsanaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là tránh xa múa hát, đờn kèn, xem nghe giải trí và trang điểm bằng hoa, dầu thơm, phấn sáp.",
+          "meaning": "Tạm ngưng ca nhạc, phim ảnh giải trí và không trang điểm, đeo trang sức hay dùng nước hoa.",
+          "meaningEn": "Temporarily stepping away from music, shows, cosmetics, perfumes, and personal adornments.",
+          "whyToKeep": "Giúp các giác quan lắng dịu, giảm bớt sự chạy theo cái đẹp bề ngoài và giải trí ồn ào.",
+          "whyToKeepEn": "Calms the sense faculties and reduces attachment to outward appearance and entertainment.",
+          "chantLines": [
+            {
+              "pali": "Nacca-gīta-vādita-visūkadassana",
+              "viet": "Con xin tránh xa múa hát, đờn kèn, xem nghe giải trí,"
+            },
+            {
+              "pali": "mālā-gandha-vilepana-dhāraṇa-maṇḍana-vibhūsanaṭṭhānā veramaṇī",
+              "viet": "tránh xa trang điểm bằng vòng hoa, hương thơm, phấn sáp,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Hôm nay tắt nhạc giải trí, mạng xã hội và ăn mặc thật giản dị.",
+            "textEn": "Turn off entertainment music and social media today, and dress simply."
+          }
+        },
+        {
+          "id": "bat-gioi-8",
+          "groupId": "bat-gioi",
+          "title": "8. Không nằm ngồi giường cao, nệm êm xa hoa",
+          "titleEn": "8. Abstaining from high and luxurious beds",
+          "paliText": "Uccāsayana-mahāsayanā veramaṇī sikkhāpadaṃ samādiyāmi.",
+          "vietText": "Con xin vâng giữ điều học là cố ý tránh xa chỗ nằm ngồi cao rộng và sang trọng.",
+          "meaning": "Không nằm giường cao sang, nệm dày êm ái quá mức; chọn chỗ ngủ đơn giản, vừa đủ.",
+          "meaningEn": "Refraining from high, overly soft, or luxurious beds and seats, choosing simple resting places.",
+          "whyToKeep": "Giảm sự buông lung, tham đắm tiện nghi thân xác và giữ tinh thần tinh tấn tỉnh thức.",
+          "whyToKeepEn": "Reduces attachment to bodily luxury and supports wakeful diligence.",
+          "chantLines": [
+            {
+              "pali": "Uccāsayana-mahāsayanā veramaṇī",
+              "viet": "Con xin tránh xa chỗ nằm ngồi cao rộng sang trọng,"
+            },
+            {
+              "pali": "sikkhāpadaṃ samādiyāmi.",
+              "viet": "con xin vâng giữ điều học này."
+            }
+          ],
+          "dailyPractice": {
+            "text": "Dọn gọn chỗ ngủ hôm nay thật đơn giản, bớt gối nệm thừa để dễ thức dậy sớm.",
+            "textEn": "Keep your sleeping space simple today with fewer extra cushions so it is easier to wake early."
+          }
+        }
+      ]
+    }
+  ]
+}
