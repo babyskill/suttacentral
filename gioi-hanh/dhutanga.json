@@ -1,0 +1,234 @@
+{
+  "versionCode": 1,
+  "practices": [
+    {
+      "id": "dhutanga-01-y-phan-tao",
+      "order": 1,
+      "title": "1. Hạnh y phấn tảo (Paṃsukūlikāṅga)",
+      "titleEn": "1. Refuse-rag wearer's practice (Paṃsukūlikāṅga)",
+      "meaning": "Mặc y phục được may vá từ vải bỏ đi hoặc vải không có chủ nhận, không nhận y mới do cư sĩ may dâng.",
+      "meaningEn": "Wearing robes made from discarded cloth rather than accepting newly tailored robes from householders.",
+      "monasticPractice": "Vị tỳ-kheo nhặt các mảnh vải bỏ đi ở nghĩa địa, đống rác hay vệ đường, giặt sạch, nhuộm vỏ cây và khâu thành y để mặc.",
+      "monasticPracticeEn": "The monk gathers discarded cloth from cemeteries, rubbish heaps, or roadsides, washes, dyes, and stitches it into robes.",
+      "significance": "Phá bỏ sự tham đắm áo đẹp, nuôi dưỡng đức tri túc và tinh thần không lệ thuộc vật chất.",
+      "significanceEn": "Removes vanity over fine clothing and nurtures contentment and independence.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: mặc giản dị, giữ gìn và dùng hết đồ đang có trước khi mua mới; tránh chạy theo thời trang.",
+      "layPracticeEn": "At lay level: dress simply, care for and use existing clothes before buying new ones, and avoid chasing fashion.",
+      "dailyPractice": {
+        "text": "Hôm nay chọn mặc bộ đồ giản dị nhất và không mua sắm thêm quần áo.",
+        "textEn": "Wear your simplest outfit today and refrain from shopping for new clothes."
+      }
+    },
+    {
+      "id": "dhutanga-02-ba-y",
+      "order": 2,
+      "title": "2. Hạnh ba y (Tecīvarikāṅga)",
+      "titleEn": "2. Triple-robe wearer's practice (Tecīvarikāṅga)",
+      "meaning": "Chỉ sử dụng đúng ba chiếc y (y nội, y vai trái và y tăng-già-lê), không cất giữ y thứ tư.",
+      "meaningEn": "Restricting oneself to only the three standard robes (under robe, upper robe, outer cloak) without keeping extras.",
+      "monasticPractice": "Vị tỳ-kheo sống gọn nhẹ với đúng bộ ba y theo Luật, khi du hành hay trú xứ đều mang theo vừa đủ.",
+      "monasticPracticeEn": "The monk lives lightly with only the three prescribed robes, carrying nothing superfluous.",
+      "significance": "Giảm thiểu tài sản cá nhân, giúp thân tâm nhẹ nhàng như chim bay chỉ mang đôi cánh.",
+      "significanceEn": "Minimizes possessions so one moves lightly like a bird carrying only its wings.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: thực tập tối giản đồ dùng cá nhân, phân loại và cho đi những món đồ dư thừa.",
+      "layPracticeEn": "At lay level: practice minimalism with personal belongings and give away unused items.",
+      "dailyPractice": {
+        "text": "Dọn lại góc bàn hoặc tủ đồ, chọn ra một món không dùng tới để tặng hoặc bỏ gọn.",
+        "textEn": "Tidy a drawer or closet and set aside one unused item to donate or clear out."
+      }
+    },
+    {
+      "id": "dhutanga-03-khat-thuc",
+      "order": 3,
+      "title": "3. Hạnh khất thực (Piṇḍapātikāṅga)",
+      "titleEn": "3. Alms-food eater's practice (Piṇḍapātikāṅga)",
+      "meaning": "Chỉ thọ thực đồ ăn tự đi khất thực mỗi sáng, không nhận lời mời dùng bữa riêng hay thực phẩm dâng tại thất.",
+      "meaningEn": "Subsisting solely on food collected on the daily alms round, refusing special meal invitations.",
+      "monasticPractice": "Mỗi sáng vị tỳ-kheo ôm bình bát đi khất thực trong xóm làng, tùy duyên nhận đồ ăn được cúng dường.",
+      "monasticPracticeEn": "Each morning the monk walks on alms round with a bowl, accepting whatever food is offered.",
+      "significance": "Diệt trừ kiêu mạn, nhắc nhớ sự bình đẳng và nuôi dưỡng lòng biết ơn đối với thí chủ.",
+      "significanceEn": "Overcomes pride, reminds one of humility, and cultivates gratitude toward supporters.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: biết ơn nguồn thực phẩm và công sức của người làm ra bữa ăn, không chê bai món ăn.",
+      "layPracticeEn": "At lay level: practice gratitude for those who grew and prepared your food, without complaining about meals.",
+      "dailyPractice": {
+        "text": "Trước bữa ăn hôm nay, dừng lại vài giây quán niệm công ơn của người làm ra thức ăn và dùng bữa trong chánh niệm.",
+        "textEn": "Pause briefly before eating today to reflect with gratitude on those who made the meal possible."
+      }
+    },
+    {
+      "id": "dhutanga-04-khat-thuc-tung-nha",
+      "order": 4,
+      "title": "4. Hạnh khất thực từng nhà (Sapadānikāṅga)",
+      "titleEn": "4. House-to-house seeker's practice (Sapadānikāṅga)",
+      "meaning": "Đi khất thực theo thứ tự từng nhà một, không bỏ qua nhà nghèo để chọn nhà giàu có thức ăn ngon.",
+      "meaningEn": "Going from house to house in strict order without skipping poor homes in favor of wealthy ones.",
+      "monasticPractice": "Vị tỳ-kheo đi đều từng cổng nhà theo thứ tự, bình đẳng trước mọi gia đình giàu hay nghèo.",
+      "monasticPracticeEn": "The monk walks past every house in order, treating poor and wealthy households equally.",
+      "significance": "Phá bỏ tâm phân biệt sang hèn, giúp mọi thí chủ đều có cơ hội gieo duyên lành.",
+      "significanceEn": "Breaks down social discrimination and gives every household an equal chance to practice generosity.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: đối xử bình đẳng, lễ độ với mọi người xung quanh bất kể địa vị hay hoàn cảnh.",
+      "layPracticeEn": "At lay level: treat everyone equally with kindness and respect regardless of status or wealth.",
+      "dailyPractice": {
+        "text": "Hôm nay chủ động mỉm cười hoặc chào hỏi tử tế với một người phục vụ, bảo vệ hay người lao động bạn gặp.",
+        "textEn": "Offer a warm greeting or sincere thanks to a service worker, guard, or laborer you meet today."
+      }
+    },
+    {
+      "id": "dhutanga-05-mot-bua",
+      "order": 5,
+      "title": "5. Hạnh ăn một bữa (Ekāsanikāṅga)",
+      "titleEn": "5. One-sessioner's practice (Ekāsanikāṅga)",
+      "meaning": "Trong một ngày chỉ ăn duy nhất một bữa tại một chỗ ngồi, đứng dậy rồi không ăn thêm bữa khác.",
+      "meaningEn": "Eating only one meal a day in a single sitting, taking no further solid food after standing up.",
+      "monasticPractice": "Vị tỳ-kheo chỉ ngồi xuống thọ thực một lần duy nhất trong ngày (trước ngọ), giữ thân nhẹ nhàng ít bệnh.",
+      "monasticPracticeEn": "The monk sits down to eat only once a day before noon, keeping the body light and healthy.",
+      "significance": "Tiết chế sự tham ăn, bớt thời gian lo nghĩ về ăn uống để dành tâm cho việc tu tập.",
+      "significanceEn": "Restrains greed for food and frees time and energy for Dharma practice.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: ăn uống điều độ, không ăn vặt liên tục giữa các bữa; có thể thử ăn tối thật nhẹ hoặc nhịn ăn tối vào ngày trai.",
+      "layPracticeEn": "At lay level: eat moderately, avoid constant snacking between meals, or try a very light dinner on Uposatha days.",
+      "dailyPractice": {
+        "text": "Hôm nay không ăn vặt ngoài các bữa chính; chỉ ăn đủ no vừa phải.",
+        "textEn": "Skip snacks between main meals today and eat only a moderate portion."
+      }
+    },
+    {
+      "id": "dhutanga-06-an-trong-bat",
+      "order": 6,
+      "title": "6. Hạnh ăn trong bát (Pattapiṇḍikāṅga)",
+      "titleEn": "6. Bowl-food eater's practice (Pattapiṇḍikāṅga)",
+      "meaning": "Đựng tất cả thức ăn trong một chiếc bát duy nhất để dùng, không bày nhiều chén đĩa riêng.",
+      "meaningEn": "Eating all food from a single alms bowl without using separate side dishes.",
+      "monasticPractice": "Vị tỳ-kheo nhận cơm và thức ăn chung vào một bình bát và ăn trong chánh niệm, không phân biệt ngon dở.",
+      "monasticPracticeEn": "The monk receives rice and side dishes together in one bowl and eats mindfully without craving delicacies.",
+      "significance": "Chuyển hóa tâm phân biệt vị giác, thấy rõ thức ăn chỉ để nuôi thân hành đạo.",
+      "significanceEn": "Overcomes craving for varied flavors and reminds one that food is solely for sustaining practice.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: ăn giản dị với ít chén đĩa, không đòi hỏi bày biện cầu kỳ hay kén chọn món ăn.",
+      "layPracticeEn": "At lay level: eat simply with minimal dishes and without demanding elaborate presentation.",
+      "dailyPractice": {
+        "text": "Bữa trưa hoặc tối hôm nay dùng một tô/đĩa gọn nhẹ duy nhất, ăn chậm và trọn vẹn.",
+        "textEn": "Have one meal today in a single simple bowl or plate, eating slowly and mindfully."
+      }
+    },
+    {
+      "id": "dhutanga-07-khong-an-them",
+      "order": 7,
+      "title": "7. Hạnh không ăn thêm sau khi đã thôi (Khalupacchābhattikāṅga)",
+      "titleEn": "7. Later-food-refuser's practice (Khalupacchābhattikāṅga)",
+      "meaning": "Khi đã báo hiệu đủ hoặc đã ngưng ăn thì không nhận thêm thức ăn nữa dù được mời món ngon.",
+      "meaningEn": "Refusing any additional food once one has indicated sufficiency or stopped eating.",
+      "monasticPractice": "Vị tỳ-kheo biết đủ ngay trong bữa ăn; một khi đã khước từ thì giữ trọn quyết định ấy.",
+      "monasticPracticeEn": "The monk practices knowing sufficiency during the meal and never accepts extra food afterwards.",
+      "significance": "Rèn luyện sự biết đủ (tri túc) và khả năng tự chủ trước cám dỗ vị giác.",
+      "significanceEn": "Trains contentment (santuṭṭhi) and self-restraint against cravings for taste.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: biết dừng lại khi đã vừa no, không ăn cố hay gắp thêm chỉ vì món ngon.",
+      "layPracticeEn": "At lay level: stop eating when comfortably satisfied, without overeating just because food tastes good.",
+      "dailyPractice": {
+        "text": "Hôm nay dừng đũa khi cảm thấy vừa đủ khoảng 80%, không ăn cố thêm.",
+        "textEn": "Stop eating at around 80% fullness today without taking extra helpings."
+      }
+    },
+    {
+      "id": "dhutanga-08-o-rung",
+      "order": 8,
+      "title": "8. Hạnh ở rừng (Āraññikāṅga)",
+      "titleEn": "8. Forest-dweller's practice (Āraññikāṅga)",
+      "meaning": "Sống xa khu dân cư ồn ào, cư ngụ nơi rừng núi yên tĩnh để chuyên tâm thiền định.",
+      "meaningEn": "Living away from bustling towns and villages, dwelling in quiet forest areas for meditation.",
+      "monasticPractice": "Vị tỳ-kheo rời xóm làng, sống ở trú xứ rừng (cách làng ít nhất 500 tầm cung theo Luật), chỉ vào làng khi khất thực.",
+      "monasticPracticeEn": "The monk resides in a forest hermitage away from villages, entering settlements only for alms.",
+      "significance": "Tạo môi trường tĩnh lặng, ít duyên sự xao nhãng giúp định tâm phát triển nhanh chóng.",
+      "significanceEn": "Provides stillness free from worldly distractions so concentration develops steadily.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: tìm những khoảng lặng yên tĩnh trong ngày hoặc cuối tuần ở công viên, thiên nhiên, tránh ồn ào.",
+      "layPracticeEn": "At lay level: seek quiet moments in nature or a peaceful corner each day, away from noise.",
+      "dailyPractice": {
+        "text": "Dành 15 phút ngồi yên lặng ở nơi thoáng đãng, tắt thông báo điện thoại để tâm lắng dịu.",
+        "textEn": "Spend 15 quiet minutes in a calm spot with phone notifications turned off."
+      }
+    },
+    {
+      "id": "dhutanga-09-ngoi-goc-cay",
+      "order": 9,
+      "title": "9. Hạnh ngồi gốc cây (Rukkhamūlikāṅga)",
+      "titleEn": "9. Tree-root dweller's practice (Rukkhamūlikāṅga)",
+      "meaning": "Sống dưới bóng cây thay vì trong nhà cửa xây dựng kiên cố.",
+      "meaningEn": "Dwelling beneath the shelter of a tree rather than inside roofed buildings.",
+      "monasticPractice": "Vị tỳ-kheo chọn một gốc cây thích hợp trong rừng để tọa thiền và nghỉ ngơi, không lệ thuộc phòng ốc.",
+      "monasticPracticeEn": "The monk chooses a suitable tree in the forest for meditation and rest, free from attachment to buildings.",
+      "significance": "Nuôi dưỡng tâm buông xả chỗ ở tiện nghi và hòa hợp với thiên nhiên.",
+      "significanceEn": "Cultivates non-attachment to comfortable housing and harmony with nature.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: không quá câu nệ tiện nghi sang trọng; có thể thực hành thiền hoặc đi bộ chánh niệm dưới bóng cây.",
+      "layPracticeEn": "At lay level: avoid clinging to luxury; try mindful walking or sitting quietly under a tree.",
+      "dailyPractice": {
+        "text": "Hôm nay đi bộ chậm rãi vài phút ngoài trời hoặc dưới tán cây, chú ý từng bước chân và hơi thở.",
+        "textEn": "Take a slow mindful walk outdoors or under trees today, noticing each step and breath."
+      }
+    },
+    {
+      "id": "dhutanga-10-o-ngoai-troi",
+      "order": 10,
+      "title": "10. Hạnh ở ngoài trời (Abbhokāsikāṅga)",
+      "titleEn": "10. Open-air dweller's practice (Abbhokāsikāṅga)",
+      "meaning": "Sống ngoài trời trống, không nương dưới mái nhà lẫn tán cây (chỉ nương lều vải tạm khi mưa lớn nếu cần).",
+      "meaningEn": "Dwelling in the open air, avoiding both roofed shelters and the cover of trees.",
+      "monasticPractice": "Vị tỳ-kheo hành trì dưới bầu trời rộng mở để phá bỏ sự tìm cầu che chở tiện nghi, trừ khi bệnh nặng hoặc mưa bão.",
+      "monasticPracticeEn": "The monk stays under the open sky to overcome attachment to shelter, except during illness or heavy storms.",
+      "significance": "Rèn luyện tâm khoáng đạt, vô úy và phá trừ sự luyến ái chỗ trú ẩn.",
+      "significanceEn": "Develops a vast, fearless mind free from clinging to shelter.",
+      "layLevel": "study-only"
+    },
+    {
+      "id": "dhutanga-11-o-nghia-dia",
+      "order": 11,
+      "title": "11. Hạnh ở nghĩa địa (Susānikāṅga)",
+      "titleEn": "11. Charnel-ground dweller's practice (Susānikāṅga)",
+      "meaning": "Cư ngụ tại nghĩa địa hoặc nơi hỏa táng để thường xuyên quán niệm vô thường và cái chết.",
+      "meaningEn": "Dwelling near a cemetery or charnel ground to contemplate impermanence and mortality.",
+      "monasticPractice": "Vị tỳ-kheo có đủ định lực và sự hướng dẫn sống nơi nghĩa địa, luôn giữ chánh niệm quán bất tịnh và vô thường.",
+      "monasticPracticeEn": "A well-trained monk dwells at a charnel ground with steady mindfulness on impermanence and foulness.",
+      "significance": "Phá tan ảo tưởng về thân thể trường tồn, dập tắt tham dục và tinh tấn tu tập không dễ duôi.",
+      "significanceEn": "Shatters illusions of bodily permanence, subdues sensual craving, and inspires urgency in practice.",
+      "layLevel": "study-only"
+    },
+    {
+      "id": "dhutanga-12-tuy-cho-o",
+      "order": 12,
+      "title": "12. Hạnh tùy chỗ ở (Yathāsantatikāṅga)",
+      "titleEn": "12. Any-bed user's practice (Yathāsantatikāṅga)",
+      "meaning": "Chấp nhận bất kỳ chỗ nghỉ ngơi nào được Tăng chúng phân chia, không kén chọn tốt xấu.",
+      "meaningEn": "Being content with whatever dwelling or sleeping place is assigned, without choosing or complaining.",
+      "monasticPractice": "Vị tỳ-kheo vui vẻ nhận chỗ ở được sắp xếp dù chật hẹp hay đơn sơ, không đòi hỏi đổi chỗ đẹp hơn.",
+      "monasticPracticeEn": "The monk gladly accepts whatever lodging is assigned, even if plain or small, without asking for better.",
+      "significance": "Rèn luyện đức kham nhẫn, dễ nuôi dễ dạy và buông bỏ thói quen kén chọn.",
+      "significanceEn": "Cultivates patience, ease of support, and lets go of picky preferences.",
+      "layLevel": "practice",
+      "layPractice": "Ở mức cư sĩ: tập tùy duyên hoan hỷ khi đi công tác, du lịch hay sinh hoạt tập thể, không phàn nàn chỗ ngồi chỗ nghỉ.",
+      "layPracticeEn": "At lay level: practice adaptability and contentment with seating or lodging when traveling or in groups.",
+      "dailyPractice": {
+        "text": "Hôm nay đón nhận một điều bất tiện nhỏ trong sinh hoạt với tâm bình thản, không phàn nàn.",
+        "textEn": "Accept one small inconvenience today with calm equanimity and without complaining."
+      }
+    },
+    {
+      "id": "dhutanga-13-chi-ngoi-khong-nam",
+      "order": 13,
+      "title": "13. Hạnh chỉ ngồi không nằm (Nesajjikāṅga)",
+      "titleEn": "13. Sitter's practice (Nesajjikāṅga)",
+      "meaning": "Chỉ sử dụng ba oai nghi đi, đứng, ngồi; hoàn toàn không nằm xuống để ngủ nghỉ.",
+      "meaningEn": "Maintaining only the three postures—walking, standing, and sitting—never lying down.",
+      "monasticPractice": "Vị tỳ-kheo tinh tấn thực hành trong ba tư thế đứng, đi, ngồi suốt ngày đêm để đối trị hôn trầm thụy miên.",
+      "monasticPracticeEn": "The monk practices diligently in walking, standing, and sitting postures day and night to overcome sloth and torpor.",
+      "significance": "Biểu trưng cho ý chí tinh tấn dũng mãnh vượt qua sự lười biếng và ham ngủ.",
+      "significanceEn": "Embodies heroic diligence in overcoming laziness and excessive sleep.",
+      "layLevel": "study-only"
+    }
+  ]
+}
