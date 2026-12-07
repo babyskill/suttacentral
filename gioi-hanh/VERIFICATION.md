@@ -45,3 +45,24 @@ Note: `cu-tuc-gioi` is reference depth; `meaningEn` is omitted where `suttacentr
 - **Ngũ giới (`ngu-gioi`, 5 precepts):** Standard Theravāda Pañcasīla formula (`Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi` ... `Surā-meraya-majja-pamādaṭṭhānā...`).
 - **Bát giới (`bat-gioi`, 8 precepts):** Standard Theravāda Aṭṭhaṅga-sīla / Uposatha-sīla formula (3rd precept `Abrahmacariyā`, 6th `Vikālabhojanā`, 7th `Nacca-gīta-...`, 8th `Uccāsayana-mahāsayanā`).
 - **Thập giới (`thap-gioi`, 10 precepts):** Standard Theravāda Dasa-sikkhāpada for Sāmaṇera (splitting 7th/8th of Bát giới into 7th & 8th, 9th `Uccāsayana`, 10th `Jātarūpa-rajata-paṭiggahaṇā`).
+
+## 4. 311 Cụ Túc Giới Tỳ-kheo-ni (`precepts.json` → `cu-tuc-gioi-ni`)
+Source:
+- Enumeration and canonical Pāṭimokkha order: `pli-tv-bi-pm` (*Bhikkhunīpāṭimokkhapāḷi*) in `suttacentral_en.db`.
+- Nuns-specific Vietnamese rules (130 rules): `pli-tv-bi-vb-*` in `suttacentral_vi.db` (Bhikkhu Indacanda Vietnamese translation: `pj5..8`, `ss1..6`, `ss10..13`, `np1..12`, `pc1..96` including `pc91-93`, `pd1`, `pd2-8`).
+- Shared (*sādhāraṇa*) rules (181 rules): cross-referenced from `pli-tv-bu-vb-*` / `cu-tuc-gioi` (`pj1..4`, `ss7..9` & `14..17`, `np13..30`, `pc97..166`, `sk1..75`, `as1..7`), with gender/sangha terms adapted for Bhikkhunīs (`tỳ khưu ni`, `chư đại đức ni`, etc.).
+- English meanings (`meaningEn`): extracted from `pli-tv-bi-pm` in `suttacentral_en.db` for all 311 rules.
+
+| Section | Pali Prefix | Count |
+|---|---|---|
+| Pārājika (Bất cộng trụ) | `pli-tv-bi-vb-pj5..8` + shared `bu-vb-pj1..4` | 8 |
+| Saṅghādisesa (Tăng tàng) | `pli-tv-bi-vb-ss1..6, 10..13` + shared `bu-vb-ss5, 8..13` | 17 |
+| Nissaggiya Pācittiya (Ưng xả đối trị) | `pli-tv-bi-vb-np1..12` + shared `bu-vb-np1..3, 6..10, 18..20, 22..23, 25..28, 30` | 30 |
+| Pācittiya (Ưng đối trị) | `pli-tv-bi-vb-pc1..96` + shared `bu-vb-pc` (70 rules) | 166 |
+| Pāṭidesanīya (Ưng phát lộ) | `pli-tv-bi-vb-pd1`, `pli-tv-bi-vb-pd2-8` | 8 |
+| Sekhiya (Ưng học pháp) | `pli-tv-bi-vb-sk1` / shared `bu-vb-sk1..75` | 75 |
+| Adhikaraṇasamatha (Pháp dàn xếp tranh tụng) | `pli-tv-bi-vb-as1-7` / shared `bu-vb-as1-7` | 7 |
+| **Total** | | **311** |
+
+- **Authored-from-Pali rule IDs (0 rules):** None — all 311 rules have Vietnamese text sourced from Bhikkhu Indacanda's `pli-tv-bi-vb-*` (130 rules) or adapted from `pli-tv-bu-vb-*` / `cu-tuc-gioi` (181 shared rules).
+- **Note:** `noteForLaypeople` and `noteForLaypeopleEn` use the exact approved Bhikkhunī notice wording. `manifest.json` bumped to `versionCode: 2`.
