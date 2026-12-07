@@ -510,8 +510,8 @@
       "titleEn": "Bhikkhu Pāṭimokkha (227 Precepts)",
       "description": "227 điều học của chư Tăng Tỳ-kheo trong Luật tạng Theravāda — phần tra cứu tham khảo cho cư sĩ.",
       "descriptionEn": "The 227 monastic training rules of the Theravāda Bhikkhu Pāṭimokkha — reference catalog for lay study.",
-      "noteForLaypeople": "Giới cụ túc là giới của chư Tăng, để chư Tăng tự giữ và tự tụng. Cư sĩ chúng ta học để hiểu và hộ trì, không dùng giới này để soi xét hay phê phán các vị Tăng.",
-      "noteForLaypeopleEn": "The Bhikkhu Pāṭimokkha precepts belong to the monastic Sangha for monks to uphold and recite. As lay practitioners, we study them to understand and support the Sangha, never to judge or criticize monks.",
+      "noteForLaypeople": "Giới cụ túc là giới của chư Tăng, do chư Tăng tự giữ và tự tụng. Đại chúng học phần này để hiểu và hộ trì, không dùng để soi xét hay phê phán các vị Tăng.",
+      "noteForLaypeopleEn": "The Bhikkhu precepts are the precepts of the Sangha, kept and recited by the Sangha themselves. This section is included so everyone may study and understand it in a spirit of support, not to scrutinize or criticize the monks.",
       "precepts": [
         {
           "id": "cu-tuc-1",
